@@ -1,0 +1,18 @@
+{
+  "name": "exam-coach",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Practice website for Data Analytics in Accounting with a skill scorecard that steers practice toward weak spots.",
+  "scripts": {
+    "dev": "node tools/serve.mjs",
+    "validate": "node tools/validate.mjs",
+    "test": "node --test",
+    "deploy": "npm run validate && npm test && wrangler deploy",
+    "preview": "wrangler dev"
+  },
+  "devDependencies": {
+    "sql.js": "^1.13.0",
+    "wrangler": "^4.169.0"
+  }
+}
